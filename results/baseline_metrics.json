@@ -1,0 +1,8 @@
+{
+    "model": "TF-IDF + Logistic Regression",
+    "training_records": 2683,
+    "validation_records": 184,
+    "accuracy": 0.7282608695652174,
+    "macro_f1": 0.5851352013499946,
+    "weighted_f1": 0.7317018983146797
+}

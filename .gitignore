@@ -1,0 +1,44 @@
+
+# Python environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+dist/
+frontend_47k/node_modules/
+frontend_47k/dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.arff
+
+# Model weights and checkpoints
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Logs and temporary files
+logs/
+*.log
+.ipynb_checkpoints/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
